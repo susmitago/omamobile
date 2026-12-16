@@ -70,4 +70,6 @@ Large trees live outside the repo: the Android-side sources, images and captures
 
 ## Contributing
 
+For device work, review the [active slot plan](docs/ACTIVE-SLOT-PLAN.md) and [remote testing notes](docs/REMOTE-TESTING.md) before choosing a test device.
+
 Bringing up another device, fixing a driver or improving the phone shell: start with [CONTRIBUTING.md](CONTRIBUTING.md). It covers the safety model (stock Android stays on slot A, the read-only storage guard, backups, dead-man switches), the build and flash loop, a step-by-step guide to bringing up a new device, and how to submit kernel and package changes. AI coding agents should also read [AGENTS.md](AGENTS.md). The status of each device is in [docs/DEVICES.md](docs/DEVICES.md), and what's next in [docs/ROADMAP.md](docs/ROADMAP.md).
